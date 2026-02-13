@@ -12,7 +12,7 @@ from sklearn.metrics import accuracy_score, confusion_matrix, classification_rep
 # =========================
 # CONFIG (EDIT PATHS)
 # =========================
-BASE_DIR = r"C:\Users\anwar\OneDrive\Desktop\AI_Automation_Practice\fake_news_detector_project"
+BASE_DIR = r"Add Your Own Path"
 DATA_DIR = os.path.join(BASE_DIR, "data")
 OUT_DIR = os.path.join(BASE_DIR, "outputs")
 
